@@ -1,6 +1,7 @@
 name: Alpha Build Typewriter
 
 on:
+  workflow_dispatch: 
   push:
     paths:
       - "app/**"
